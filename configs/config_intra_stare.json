@@ -1,0 +1,16 @@
+{
+  "train": [
+    "STARE_im0044", "STARE_im0077", "STARE_im0081", "STARE_im0082", "STARE_im0139",
+    "STARE_im0162", "STARE_im0163", "STARE_im0235", "STARE_im0236", "STARE_im0239",
+    "STARE_im0240", "STARE_im0255", "STARE_im0291", "STARE_im0319", "STARE_im0324"
+  ],
+  "valid": [
+    "STARE_im0001", "STARE_im0002", "STARE_im0003", "STARE_im0004", "STARE_im0005"
+  ],
+  "test": [
+    "STARE_im0001", "STARE_im0002", "STARE_im0003", "STARE_im0004", "STARE_im0005"
+  ],
+  "trained_domains": [3],
+  "test_domain": 3,
+  "test_domain_name": "STARE"
+}

@@ -1,0 +1,21 @@
+{
+  "train": [
+    "CHASE_Image_13L", "CHASE_Image_01L", "CHASE_Image_14R", "CHASE_Image_06L",
+    "CHASE_Image_07R", "CHASE_Image_09R", "CHASE_Image_07L", "CHASE_Image_12R",
+    "CHASE_Image_03L", "CHASE_Image_02R", "CHASE_Image_09L", "CHASE_Image_02L",
+    "CHASE_Image_05L", "CHASE_Image_11L", "CHASE_Image_01R", "CHASE_Image_08L",
+    "CHASE_Image_10L", "CHASE_Image_12L", "CHASE_Image_03R", "CHASE_Image_13R",
+    "CHASE_Image_04R", "CHASE_Image_11R"
+  ],
+  "valid": [
+    "CHASE_Image_08R", "CHASE_Image_14L", "CHASE_Image_05R", "CHASE_Image_04L",
+    "CHASE_Image_06R", "CHASE_Image_10R"
+  ],
+  "test": [
+    "CHASE_Image_08R", "CHASE_Image_14L", "CHASE_Image_05R", "CHASE_Image_04L",
+    "CHASE_Image_06R", "CHASE_Image_10R"
+  ],
+  "trained_domains": [0],
+  "test_domain": 0,
+  "test_domain_name": "CHASE"
+}

@@ -1,0 +1,16 @@
+{
+  "train": [
+    "RECOVERY_Img01_RECOVERY-FA19", "RECOVERY_Img02_RECOVERY-FA19",
+    "RECOVERY_Img03_RECOVERY-FA19", "RECOVERY_Img04_RECOVERY-FA19",
+    "RECOVERY_Img05_RECOVERY-FA19", "RECOVERY_Img06_RECOVERY-FA19"
+  ],
+  "valid": [
+    "RECOVERY_Img07_RECOVERY-FA19", "RECOVERY_Img08_RECOVERY-FA19"
+  ],
+  "test": [
+    "RECOVERY_Img07_RECOVERY-FA19", "RECOVERY_Img08_RECOVERY-FA19"
+  ],
+  "trained_domains": [2],
+  "test_domain": 2,
+  "test_domain_name": "RECOVERY"
+}
